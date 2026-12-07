@@ -28,9 +28,10 @@ https://frontend-fundamentals.com/code-quality/en/
 
 If you have a piece of code you're unsure about, post it on the GitHub Discussions page.  
 The community can provide diverse reviews of your code, helping you and others think critically about what makes good code.  
-Highly supported cases may even make it into the Frontend Fundamentals documentation. Contribution guidelines will be announced soon.
+Highly supported cases may even make it into the Frontend Fundamentals documentation.
 
 - [Post on GitHub Discussions](https://github.com/toss/frontend-fundamentals/discussions)
+- [기여 가이드 (CONTRIBUTING.md)](./CONTRIBUTING.md)
 
 ## License
 
